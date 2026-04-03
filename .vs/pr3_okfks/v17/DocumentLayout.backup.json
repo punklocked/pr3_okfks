@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-10\\Desktop\\pr3_okfks-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C749EAE5-0995-4D5A-9FF4-4710232E60F8}|pr3_okfks\\pr3_okfks.csproj|c:\\users\\st310-10\\desktop\\pr3_okfks-main\\pr3_okfks\\tickettests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C749EAE5-0995-4D5A-9FF4-4710232E60F8}|pr3_okfks\\pr3_okfks.csproj|solutionrelative:pr3_okfks\\tickettests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketTests.cs",
+              "DocumentMoniker": "C:\\Users\\st310-10\\Desktop\\pr3_okfks-main\\pr3_okfks\\TicketTests.cs",
+              "RelativeDocumentMoniker": "pr3_okfks\\TicketTests.cs",
+              "ToolTip": "C:\\Users\\st310-10\\Desktop\\pr3_okfks-main\\pr3_okfks\\TicketTests.cs",
+              "RelativeToolTip": "pr3_okfks\\TicketTests.cs",
+              "ViewState": "AgIAAI4BAAAAAAAAAAAgwKABAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T04:25:03.548Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
